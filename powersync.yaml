@@ -1,0 +1,11 @@
+storage: {}
+
+sync_rules:
+  bucket "public":
+    table "todos": {}
+
+database:
+  url: ${POWERSYNC_DB_URL}
+
+jwt:
+  secret: ${POWERSYNC_JWT_SECRET}
